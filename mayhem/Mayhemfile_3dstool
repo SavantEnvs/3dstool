@@ -1,0 +1,9 @@
+project: savantenvs/3dstool
+target: 3dstool
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/3dstool/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_3dstool
+    libfuzzer: true
+    timeout: 30
